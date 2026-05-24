@@ -1,0 +1,10 @@
+[package]
+name = "samples"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+typed-state-grid = { workspace = true }

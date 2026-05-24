@@ -1,0 +1,10 @@
+[package]
+name = "typed-state-grid"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Idiomatic typestate-encoded grid navigation in Rust (sealed states, const-generic positions, capability traits)."
+
+[dependencies]
+typed-state-grid-macro = { workspace = true }

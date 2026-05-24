@@ -1,0 +1,20 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/typed-state-grid",
+    "crates/typed-state-grid-macro",
+    "crates/samples",
+]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.95"
+license = "MIT"
+repository = "https://github.com/dpolzer/typed-state-grid"
+
+[workspace.dependencies]
+typed-state-grid = { path = "crates/typed-state-grid" }
+typed-state-grid-macro = { path = "crates/typed-state-grid-macro" }
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }
